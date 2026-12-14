@@ -37,7 +37,7 @@ body {
   min-height: 100vh;
   background: var(--background);
   font-family: var(--font-body);
-  background-color: var(--dusty-rose);
+  /* background-color: var(--dusty-rose); */
 }
 
 .hero_section {
@@ -162,6 +162,7 @@ body {
   flex-direction: column;
   align-items: center;
   justify-content: center;
+  background-color: var(--rose-brown);
 }
 
 .collection_div {
@@ -341,4 +342,151 @@ body {
 .card_six:hover .collection_info {
   opacity: 1;
   transform: translateY(0);
+}
+
+/* New Arrival Section */
+.new_arrival {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--dusty-rose);
+}
+
+.new_arrival h1 {
+  font-family: var(--font-heading);
+  font-weight: 400;
+  color: var(--chocolate);
+  font-size: 4rem;
+}
+
+.new_arrival_box {
+  height: 85vh;
+  width: 98%;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+  gap: 0.5rem;
+}
+
+.new_arr_one {
+  grid-row: 1/6;
+  grid-column: 1/2;
+  background-image: url("assets/new-product-3.webp");
+  background-position: center;
+  background-size: cover;
+}
+
+.new_arr_two {
+  grid-row: 2/7;
+  grid-column: 2/3;
+  background-image: url("assets/new-product-2.webp");
+  background-position: center;
+  background-size: cover;
+}
+
+.new_arr_three {
+  grid-row: 3/8;
+  grid-column: 3/4;
+  background-image: url("assets/new-product-4.webp");
+  background-position: center;
+  background-size: cover;
+}
+
+.new_arr_four {
+  grid-row: 2/7;
+  grid-column: 4/5;
+  background-image: url("assets/new-product-1.png");
+  background-position: center;
+  background-size: cover;
+}
+
+.new_arr_five {
+  grid-row: 1/5;
+  grid-column: 5/6;
+  background-image: url("assets/new-product-5.webp");
+  background-position: center;
+  background-size: cover;
+}
+
+.arrival_card {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  cursor: pointer;
+}
+
+.arrival_card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    hsla(357, 22%, 19%, 0.85),
+    hsla(357, 22%, 19%, 0.1),
+    transparent
+  );
+  opacity: 0;
+  transition: opacity 0.6s ease;
+  z-index: 0;
+}
+
+.arrival_info {
+  position: absolute;
+  bottom: 2rem;
+  left: 1.2rem;
+  right: 0.5rem;
+  color: white;
+  z-index: 1;
+  opacity: 0;
+  transform: translateY(1.5rem);
+  transition: all 0.6s ease;
+}
+
+.arrival_info span {
+  font-size: 0.65rem;
+  letter-spacing: 0.15rem;
+}
+
+.arrival_info h2 {
+  font-family: var(--font-heading);
+  font-size: 1.6rem;
+  font-weight: 400;
+  margin: 0.6rem 0 1rem;
+}
+
+.arrival_info a {
+  color: white;
+  text-decoration: none;
+  font-size: 0.75rem;
+  border-bottom: 1px solid white;
+  padding-bottom: 0.3rem;
+}
+
+.arrival_card:hover::before {
+  opacity: 1;
+}
+
+.arrival_card:hover .arrival_info {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.new_arr_one,
+.new_arr_two,
+.new_arr_three,
+.new_arr_four,
+.new_arr_five {
+  background-size: 100% 100%;
+  transition: background-size 0.8s ease;
+}
+
+.new_arr_one:hover,
+.new_arr_two:hover,
+.new_arr_three:hover,
+.new_arr_four:hover,
+.new_arr_five:hover {
+  background-size: 108% 108%;
 }
