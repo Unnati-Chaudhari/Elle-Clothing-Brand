@@ -3,7 +3,9 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
     <link rel="stylesheet" href="style.css" />
+
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
@@ -11,22 +13,27 @@
       crossorigin="anonymous"
       referrerpolicy="no-referrer"
     />
-    <title>Document</title>
+
+    <title>Elle | Clothing Brand</title>
   </head>
+
   <body>
+    <!-- HERO SECTION -->
     <section class="hero_section">
       <nav class="navbar">
         <div class="nav_links">
-          <a>The Collection</a>
-          <a>New Season</a>
-          <a>The Atelier</a>
-          <a>Our Story</a>
+          <a href="#collections">The Collection</a>
+          <a href="#new_arr">New Season</a>
+          <a href="#atelier">The Atelier</a>
+          <a href="#atelier-story">Our Story</a>
         </div>
       </nav>
+
       <div class="hero_info_div">
         <p>The art of femininity</p>
         <h1>Elle</h1>
         <h2>Elegance in Every Detail.</h2>
+
         <a href="#collections" class="explore_btn">
           Explore Collection
           <i class="fa-solid fa-arrow-right-long"></i>
@@ -34,59 +41,73 @@
       </div>
     </section>
 
+    <!-- COLLECTION SECTION -->
     <section class="explore_collections" id="collections">
       <div class="collection_div">
         <div class="card_one box">
           <div class="collection_info">
             <p>01 / ELLE EDIT</p>
             <h2>The Evening Edit</h2>
-            <a href="#"
-              >Explore Collection <i class="fa-solid fa-arrow-right"></i
-            ></a>
+            <a href="#">
+              Explore Collection
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
           </div>
         </div>
+
         <div class="card_two box">
           <h1>Our</h1>
-
           <h1>Collection</h1>
         </div>
+
         <div class="card_three box">
           <h1>Explore</h1>
         </div>
+
         <div class="card_four box">
           <div class="collection_info">
             <p>02 / ELLE EDIT</p>
             <h2>The Statement Edit</h2>
-            <a href="#"
-              >Explore Collection <i class="fa-solid fa-arrow-right"></i
-            ></a>
+            <a href="#">
+              Explore Collection
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
           </div>
         </div>
+
         <div class="card_five box">
           <div class="collection_info">
             <p>03 / ELLE EDIT</p>
             <h2>The Romantic Edit</h2>
-            <a href="#"
-              >Explore Collection <i class="fa-solid fa-arrow-right"></i
-            ></a>
+            <a href="#">
+              Explore Collection
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
           </div>
         </div>
+
         <div class="card_six box">
           <div class="collection_info">
             <p>04 / ELLE EDIT</p>
             <h2>Everyday Elegance</h2>
-            <a href="#"
-              >Explore Collection <i class="fa-solid fa-arrow-right"></i
-            ></a>
+            <a href="#">
+              Explore Collection
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="new_arrival">
-      <h1>New Arrivals</h1>
+    <!-- NEW ARRIVALS SECTION -->
+    <section class="new_arrival" id="new_arr">
+      <h1 class="reveal">New Arrivals</h1>
 
-      <div class="new_arrival_box">
+      <p class="new_arr_para reveal reveal-delay-1">
+        A little less ordinary, a little more extraordinary.
+      </p>
+
+      <div class="new_arrival_box reveal reveal-delay-2">
         <div class="new_arr_one arrival_card">
           <div class="arrival_info">
             <span>01 / NEW SEASON</span>
@@ -136,6 +157,61 @@
             ></a>
           </div>
         </div>
+      </div>
+    </section>
+
+    <section class="the_atelier" id="atelier">
+      <div class="atelier_div">
+        <h1 class="atelier_heading">The Atelier.</h1>
+        <span class="atelier_circle">ELLE • EST. 2026</span>
+      </div>
+    </section>
+
+    <section class="atelier_story" id="atelier-story">
+      <div class="story_top reveal">
+        <span class="story_label">THE ELLE ATELIER · EST. 2026</span>
+
+        <h1>
+          Where Every Detail<br />
+          <em>Tells a Story.</em>
+        </h1>
+
+        <p>
+          At Elle, the Atelier is where imagination meets craftsmanship.
+          Inspired by timeless femininity and modern elegance, every design
+          begins with a vision — thoughtfully shaped through delicate details,
+          beautiful textures and a love for the art of dressing.
+        </p>
+      </div>
+
+      <div class="story_features">
+        <div class="story_feature reveal reveal-delay-1">
+          <span>01</span>
+          <h2>Thoughtful Design</h2>
+          <p>
+            Every silhouette begins with an intention and a vision of beauty.
+          </p>
+        </div>
+
+        <div class="story_feature reveal reveal-delay-2">
+          <span>02</span>
+          <h2>Artful Details</h2>
+          <p>
+            A celebration of textures, delicate finishes and considered details.
+          </p>
+        </div>
+
+        <div class="story_feature reveal reveal-delay-3">
+          <span>03</span>
+          <h2>Timeless Elegance</h2>
+          <p>Pieces inspired by femininity, designed to transcend seasons.</p>
+        </div>
+      </div>
+
+      <div class="story_footer reveal">
+        <span>ELLE</span>
+        <p>Elegance is in the details.</p>
+        <span>THE ART OF FEMININITY</span>
       </div>
     </section>
 
