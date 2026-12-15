@@ -1573,3 +1573,129 @@ body {
     box-shadow: none;
   }
 }
+
+
+/* COLLECTION SECTION - RESPONSIVE */
+/* Tablets */
+@media (max-width: 768px) {
+  .explore_collections {
+    min-height: auto;
+    padding: 4rem 0;
+  }
+
+  .collection_div {
+    width: 90%;
+    height: auto;
+    padding: 0;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: none;
+    grid-auto-rows: minmax(20rem, auto);
+    gap: 1.5rem;
+  }
+
+  .card_one,
+  .card_two,
+  .card_three,
+  .card_four,
+  .card_five,
+  .card_six {
+    grid-column: auto;
+    grid-row: auto;
+    min-width: 0;
+    min-height: 20rem;
+  }
+
+  .card_two h1,
+  .card_three h1 {
+    font-size: 2.5rem;
+  }
+
+  .collection_info {
+    left: 1rem;
+    right: 0.7rem;
+    bottom: 1.5rem;
+  }
+
+  .collection_info h2 {
+    font-size: 1.4rem;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .explore_collections {
+    padding: 3rem 0;
+  }
+
+  .collection_div {
+    width: 90%;
+    height: auto;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: none;
+    grid-auto-rows: minmax(16rem, auto);
+    gap: 1rem;
+  }
+
+  .card_one,
+  .card_two,
+  .card_three,
+  .card_four,
+  .card_five,
+  .card_six {
+    min-height: 16rem;
+    min-width: 0;
+  }
+
+  .box {
+    border-radius: 7rem 7rem 0 0;
+  }
+
+  .card_two,
+  .card_three {
+    border-radius: 7rem 7rem 0 0;
+  }
+
+  .card_two h1,
+  .card_three h1 {
+    font-size: 1.5rem;
+    margin-left: 0.4rem;
+  }
+
+  .collection_info {
+    left: 0.6rem;
+    right: 0.5rem;
+    bottom: 0.8rem;
+  }
+
+  .collection_info p {
+    font-size: 0.48rem;
+    letter-spacing: 0.05rem;
+    margin-bottom: 0.4rem;
+  }
+
+  .collection_info h2 {
+    font-size: 0.95rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .collection_info a {
+    font-size: 0.6rem;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 360px) {
+  .collection_div {
+    grid-auto-rows: minmax(14rem, auto);
+    gap: 0.8rem;
+  }
+
+  .card_two h1,
+  .card_three h1 {
+    font-size: 1.2rem;
+  }
+
+  .collection_info h2 {
+    font-size: 0.8rem;
+  }
+}
